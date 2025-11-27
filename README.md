@@ -9,7 +9,7 @@ Install `cookiecutter` command line: `pip install cookiecutter`
 
 Usage
 -----
-Generate a new Cookiecutter template layout: `cookiecutter gh:ovnicraft/cookiecutter-odoo`
+Generate a new Cookiecutter template layout: `cookiecutter gh:joseagrc/cookiecutter-odoo
 
 License
 -------
